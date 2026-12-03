@@ -198,8 +198,8 @@ importers:
         specifier: 1.27.2
         version: 1.27.2
       renovate:
-        specifier: 45.5.0
-        version: 45.5.0(supports-color@7.2.0)(typanion@3.14.0)
+        specifier: 45.6.3
+        version: 45.6.3(supports-color@7.2.0)(typanion@3.14.0)
       sort-package-json:
         specifier: 4.1.0
         version: 4.1.0
@@ -717,8 +717,8 @@ packages:
   '@qnighy/marshal@0.1.3':
     resolution: {integrity: sha512-uaDZTJYtD2UgQTGemmgWeth+e2WapZm+GkAq8UU8AJ55PKRFaf1GkH7X/uzA+Ygu8iInzIlM2FGyCUnruyMKMg==}
 
-  '@redis/client@6.3.1':
-    resolution: {integrity: sha512-masbfVKULdoAofwddepZxRhWa4w6zvBHn6TRn90TRPrRkVIlGCur3pFqwWaCbMxtYI9twepkz63e/T/tEH8GjA==}
+  '@redis/client@6.4.0':
+    resolution: {integrity: sha512-XEFSX0W1BUVFwtWC41vk5P/U5CqvacBWypFbmYHdF1gJeIYWWmEzsM2R5mPb+65SdODFQk7xuuMPFP6s1t9nhw==}
     engines: {node: '>= 20.0.0'}
     peerDependencies:
       '@node-rs/xxhash': ^1.1.0
@@ -1262,8 +1262,8 @@ packages:
     resolution: {integrity: sha512-ixNtAJndqh173VQ4KodSdJEI6nuioBWI0V1ITNKhZZsO0pEMoDxz539T4FTTbSZ/xIOSuDnzxLVRqBVSvPNE2g==}
     engines: {node: '>=18.0'}
 
-  cronstrue@3.43.0:
-    resolution: {integrity: sha512-VLCgQYlnbRJv76ZJesXhlqNvUU58rPxscLqWf1OavLJXwkir3ouJ4GTSHLtZ+MHXv8d5TxxLppzrThtz2Np63w==}
+  cronstrue@3.44.0:
+    resolution: {integrity: sha512-+CeFdkuMqhVs3JajcSYuAFgjVUGFSXFYq7qJqYrCXle7wG3+ML1hBRvT9qSaQ+Axu9VsuWEStmCWNTocd0ZM+g==}
     hasBin: true
 
   cross-spawn@7.0.6:
@@ -2493,8 +2493,8 @@ packages:
   remark@15.0.1:
     resolution: {integrity: sha512-Eht5w30ruCXgFmxVUSlNWQ9iiimq07URKeFS3hNc8cUWy1llX4KDWfyEDZRycMc+znsN9Ux5/tJ/BFdgdOwA3A==}
 
-  renovate@45.5.0:
-    resolution: {integrity: sha512-U1nxC7SDBgg43HLzcix11jHsgpe7A8h++syqvfPiatV8v7++0SRZSyKPZF321FVMu04ZbUxym3DH5aTd4cg9fg==}
+  renovate@45.6.3:
+    resolution: {integrity: sha512-5YZA8ipcklqWOsbz2Fv/R+2kHO6nlym8BfwO9fq7NMErul2nlQpMsPUHlrVnbH2GqHpj0rXAOQpKN8PC891shA==}
     engines: {node: ^24.22.3 || ^26.13.1, pnpm: ^11.0.0}
     hasBin: true
 
@@ -3668,7 +3668,7 @@ snapshots:
     dependencies:
       '@babel/runtime-corejs3': 7.29.10
 
-  '@redis/client@6.3.1(@opentelemetry/api@1.10.0)':
+  '@redis/client@6.4.0(@opentelemetry/api@1.10.0)':
     optionalDependencies:
       '@opentelemetry/api': 1.10.0
 
@@ -4170,7 +4170,7 @@ snapshots:
 
   croner@10.0.1: {}
 
-  cronstrue@3.43.0: {}
+  cronstrue@3.44.0: {}
 
   cross-spawn@7.0.6:
     dependencies:
@@ -5575,7 +5575,7 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  renovate@45.5.0(supports-color@7.2.0)(typanion@3.14.0):
+  renovate@45.6.3(supports-color@7.2.0)(typanion@3.14.0):
     dependencies:
       '@aws-sdk/client-codecommit': 3.1139.0
       '@aws-sdk/client-ec2': 3.1139.0
@@ -5607,7 +5607,7 @@ snapshots:
       '@opentelemetry/semantic-conventions': 1.45.0
       '@pnpm/parse-overrides': 1001.0.4
       '@qnighy/marshal': 0.1.3
-      '@redis/client': 6.3.1(@opentelemetry/api@1.10.0)
+      '@redis/client': 6.4.0(@opentelemetry/api@1.10.0)
       '@renovatebot/base-image': 14.2.0(zod@4.6.7)
       '@renovatebot/detect-tools': 5.0.0
       '@renovatebot/good-enough-parser': 4.0.3
@@ -5631,7 +5631,7 @@ snapshots:
       commander: 15.1.0
       common-tags: 1.8.2
       croner: 10.0.1
-      cronstrue: 3.43.0
+      cronstrue: 3.44.0
       deepmerge: 4.3.1
       dequal: 2.0.3
       detect-indent: 7.0.2
