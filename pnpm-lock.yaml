@@ -198,8 +198,8 @@ importers:
         specifier: 1.27.2
         version: 1.27.2
       renovate:
-        specifier: 45.11.1
-        version: 45.11.1(supports-color@7.2.0)(typanion@3.14.0)
+        specifier: 45.11.2
+        version: 45.11.2(supports-color@7.2.0)(typanion@3.14.0)
       sort-package-json:
         specifier: 4.1.0
         version: 4.1.0
@@ -1275,8 +1275,8 @@ packages:
     resolution: {integrity: sha512-ixNtAJndqh173VQ4KodSdJEI6nuioBWI0V1ITNKhZZsO0pEMoDxz539T4FTTbSZ/xIOSuDnzxLVRqBVSvPNE2g==}
     engines: {node: '>=18.0'}
 
-  cronstrue@3.48.0:
-    resolution: {integrity: sha512-Exb3oiF8x96sw2wnwWLGuBKcDjmZiOOvuu6/UANXFAhW4stNQpfcb2dkD89qwF5QLzz//9y6+yB3aNnVjga2Ew==}
+  cronstrue@3.50.0:
+    resolution: {integrity: sha512-TEyCgvAnGrM/AZDct9CSx70x7J92MehX+vx12hXb1ZlkyXLpFHmviL1wAnH/3NGq+pknzaVbmmwonvBMUUnG1g==}
     hasBin: true
 
   cross-spawn@7.1.2:
@@ -2512,8 +2512,8 @@ packages:
   remark@15.0.1:
     resolution: {integrity: sha512-Eht5w30ruCXgFmxVUSlNWQ9iiimq07URKeFS3hNc8cUWy1llX4KDWfyEDZRycMc+znsN9Ux5/tJ/BFdgdOwA3A==}
 
-  renovate@45.11.1:
-    resolution: {integrity: sha512-8klm27+DwYaUETC8cgejgg8MUgApumg1TDyJrVLFib3GmGE01EC92a/2aJ4h0yIX56maUx82quUqKe/1N3w0rQ==}
+  renovate@45.11.2:
+    resolution: {integrity: sha512-lx3x8TxwK1/Q0Emc2vdp3gwbBqQw8goZsTVQIUne4G9um/oQ1xVrB8MA6pmrgKZSXdRiG1xdaseJDYrMJFlTOg==}
     engines: {node: ^24.22.3 || ^26.13.1, pnpm: ^11.0.0}
     hasBin: true
 
@@ -4199,7 +4199,7 @@ snapshots:
 
   croner@10.0.1: {}
 
-  cronstrue@3.48.0: {}
+  cronstrue@3.50.0: {}
 
   cross-spawn@7.1.2:
     dependencies:
@@ -5609,7 +5609,7 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  renovate@45.11.1(supports-color@7.2.0)(typanion@3.14.0):
+  renovate@45.11.2(supports-color@7.2.0)(typanion@3.14.0):
     dependencies:
       '@aws-sdk/client-codecommit': 3.1176.0
       '@aws-sdk/client-ec2': 3.1176.0
@@ -5665,7 +5665,7 @@ snapshots:
       commander: 15.1.0
       common-tags: 1.8.2
       croner: 10.0.1
-      cronstrue: 3.48.0
+      cronstrue: 3.50.0
       deepmerge: 4.3.1
       dequal: 2.0.3
       detect-indent: 7.0.2
