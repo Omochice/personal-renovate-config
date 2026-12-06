@@ -13,6 +13,7 @@
 		"fmt:json": "biome format ./ --write",
 		"fmt:package": "sort-package-json",
 		"test": "npm-run-all test:*",
+		"test:unit": "vitest run",
 		"test:validate": "renovate-config-validator --strict default.json nix.json automerge/*.json grouping/*.json manager/*.json replacement/*.json schema/*.json"
 	},
 	"devDependencies": {
