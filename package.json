@@ -21,7 +21,7 @@
 		"jsonata": "2.3.1",
 		"npm-run-all2": "9.1.0",
 		"re2": "1.27.2",
-		"renovate": "45.13.1",
+		"renovate": "45.14.1",
 		"sort-package-json": "4.1.0",
 		"vitest": "5.1.2",
 		"yaml": "2.9.1"
