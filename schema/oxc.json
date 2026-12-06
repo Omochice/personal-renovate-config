@@ -7,7 +7,7 @@
 			"fileFormat": "json",
 			"managerFilePatterns": ["/(^|/)\\.oxlintrc(\\.json)?$/"],
 			"matchStrings": [
-				"{ 'currentValue': $contains($.'$schema', '_v') ? $substringBefore($substringAfter($.'$schema', '_v'), '/') : undefined }"
+				"{ 'currentValue': $contains($.'$schema', 'oxlint@') ? $substringBefore($substringAfter($.'$schema', 'oxlint@'), '/') : $contains($.'$schema', '_v') ? $substringBefore($substringAfter($.'$schema', '_v'), '/') : undefined }"
 			],
 			"datasourceTemplate": "npm",
 			"depNameTemplate": "oxlint"
@@ -17,7 +17,7 @@
 			"fileFormat": "json",
 			"managerFilePatterns": ["/(^|/)\\.oxfmtrc\\.json$/"],
 			"matchStrings": [
-				"{ 'currentValue': $contains($.'$schema', '_v') ? $substringBefore($substringAfter($.'$schema', '_v'), '/') : undefined }"
+				"{ 'currentValue': $contains($.'$schema', 'oxfmt@') ? $substringBefore($substringAfter($.'$schema', 'oxfmt@'), '/') : $contains($.'$schema', '_v') ? $substringBefore($substringAfter($.'$schema', '_v'), '/') : undefined }"
 			],
 			"datasourceTemplate": "npm",
 			"depNameTemplate": "oxfmt"
