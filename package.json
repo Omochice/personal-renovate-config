@@ -26,7 +26,12 @@
 		"vitest": "5.1.2",
 		"yaml": "2.9.1"
 	},
-	"packageManager": "pnpm@12.26.0",
+	"devEngines": {
+		"packageManager": {
+			"name": "pnpm",
+			"version": "12.26.0"
+		}
+	},
 	"pnpm": {
 		"onlyBuiltDependencies": [
 			"@biomejs/biome",
