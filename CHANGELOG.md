@@ -1,5 +1,12 @@
 # Changelog
 
+## [3.1.0](https://github.com/Omochice/personal-renovate-config/compare/v3.0.0...v3.1.0) (2026-12-06)
+
+
+### Features
+
+* extract oxlint/oxfmt versions from npm CDN $schema URLs ([#2285](https://github.com/Omochice/personal-renovate-config/issues/2285)) ([da07ebb](https://github.com/Omochice/personal-renovate-config/commit/da07ebb6e44f664b82535e3fe90ee1bb2195139f))
+
 ## [3.0.0](https://github.com/Omochice/personal-renovate-config/compare/v2.0.0...v3.0.0) (2026-10-26)
 
 
