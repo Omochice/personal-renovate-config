@@ -189,8 +189,8 @@ importers:
         specifier: 2.6.10
         version: 2.6.10
       jsonata:
-        specifier: 2.3.1
-        version: 2.3.1
+        specifier: 2.3.2
+        version: 2.3.2
       node:
         specifier: runtime:26.14.0
         version: runtime:26.14.0
@@ -1850,8 +1850,8 @@ packages:
     resolution: {integrity: sha512-xd1uwUrKeIcJbsWhaoS3qAX4Ea8m0Mw0G5nlnAQvPT7TbZ5qaPdzBVTQia9KfyuyQm+nenfyjvzUDTRYHsC2sw==}
     engines: {node: '>= 8'}
 
-  jsonata@2.3.1:
-    resolution: {integrity: sha512-ge3YNxpyy8fxBoRXTLWB1NQ5xyYOYXSLZY/j0ujoTFgUG0CmvClSgQN7umB2IKaDv6LCO6WW47/4ytxxTP0I/A==}
+  jsonata@2.3.2:
+    resolution: {integrity: sha512-Qz7ePFlpo8VXx9YYlxje8ki0luPEXKopCB97a4GQcHA12qJWEZLd3KEBxjSyfjFmc2v0Tna0r17z/nY0jbTOJQ==}
     engines: {node: '>= 8'}
 
   jsonc-morph@0.3.6:
@@ -4923,7 +4923,7 @@ snapshots:
 
   jsonata@2.2.1: {}
 
-  jsonata@2.3.1: {}
+  jsonata@2.3.2: {}
 
   jsonc-morph@0.3.6: {}
 
