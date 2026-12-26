@@ -201,8 +201,8 @@ importers:
         specifier: 1.27.3
         version: 1.27.3
       renovate:
-        specifier: 45.48.5
-        version: 45.48.5(supports-color@7.2.0)(typanion@3.14.0)
+        specifier: 45.49.6
+        version: 45.49.6(supports-color@7.2.0)(typanion@3.14.0)
       sort-package-json:
         specifier: 4.2.1
         version: 4.2.1
@@ -417,8 +417,8 @@ packages:
   '@cdktf/hcl2json@0.21.0':
     resolution: {integrity: sha512-cwX3i/mSJI/cRrtqwEPRfawB7pXgNioriSlkvou8LWiCrrcDe9ZtTbAbu8W1tEJQpe1pnX9VEgpzf/BbM7xF8Q==}
 
-  '@containerbase/base@15.1.53':
-    resolution: {integrity: sha512-6lfPzZT621BLtueYs/c1LR3JBv5qEBc3AHIY36CTFZBIa8P0Y4Z8SEGnbwsyVg3XcC7iz2Rpgtm8E6Y7t1GsXg==}
+  '@containerbase/base@15.1.54':
+    resolution: {integrity: sha512-cm4cgvhggzWF4y9dgkvwMvXqs346Vnk3lAAjOr+iOm7yO5vlKXSW2TEta4WuMJtCyzsx/BKtaJYPpqQ43ws7gw==}
     engines: {node: '>=24.10.0'}
     peerDependencies:
       zod: ^4.0.0
@@ -426,8 +426,8 @@ packages:
       zod:
         optional: true
 
-  '@containerbase/base@15.1.54':
-    resolution: {integrity: sha512-cm4cgvhggzWF4y9dgkvwMvXqs346Vnk3lAAjOr+iOm7yO5vlKXSW2TEta4WuMJtCyzsx/BKtaJYPpqQ43ws7gw==}
+  '@containerbase/base@15.1.56':
+    resolution: {integrity: sha512-mxAWjjotD2AhGDO7e5SXl3MjnTX+y15FdCbt4qdzQs96468JrUbcP01tm4w8rRGeL8EqP3kZSYechLVDYUyLIA==}
     engines: {node: '>=24.10.0'}
     peerDependencies:
       zod: ^4.0.0
@@ -745,8 +745,8 @@ packages:
       '@opentelemetry/api':
         optional: true
 
-  '@renovatebot/base-image@14.18.4':
-    resolution: {integrity: sha512-iQPB9dQ+ClZd2HciiPze6B+7yOvrC0noKVcysLsVSS+prmVLkdB+w1Xm/xDdfjGkg5+SI07GvrLTDoAI2BszhQ==}
+  '@renovatebot/base-image@14.18.8':
+    resolution: {integrity: sha512-3VChUY2tuDLjcWo8mXxPWQecdN++CfTHOuM6S05SaiWbXKDNAj3cmXvuaxAMqjlHkrQjQmdZ8PAogjNXU38mpw==}
     engines: {node: '>=24.10.0'}
     peerDependencies:
       zod: ^4.0.0
@@ -2651,8 +2651,8 @@ packages:
   remark@15.0.1:
     resolution: {integrity: sha512-Eht5w30ruCXgFmxVUSlNWQ9iiimq07URKeFS3hNc8cUWy1llX4KDWfyEDZRycMc+znsN9Ux5/tJ/BFdgdOwA3A==}
 
-  renovate@45.48.5:
-    resolution: {integrity: sha512-fMLxuRZWlZNXhKoMOHbp8xlMkC5Gq+ZG3EIL+xvGUwQYPMg22Dw0FFC+KoD+xQzfeg+8Qtf+MpLnMOlSZstAWA==}
+  renovate@45.49.6:
+    resolution: {integrity: sha512-7SVtktwPYf3GRfHKRhWZhpS1p4s9+t6MiC+grFMOFF7bE+4d9m5PIWyMzCon8ntN4E0ecJZCh/MXCaA2vA5W0w==}
     engines: {node: ^24.22.3 || ^26.13.1, pnpm: ^11.0.0}
     hasBin: true
 
@@ -2709,8 +2709,8 @@ packages:
     resolution: {integrity: sha512-b3rppTKm9T+PsVCBEOUR46GWI7fdOs00VKZ1+9c1EWDaDMvjQc6tUwuFyIprgGgTcWoVHSKrU8H31ZHA2e0RHA==}
     engines: {node: '>=10'}
 
-  sax@1.6.1:
-    resolution: {integrity: sha512-42tBVwLWnaQvW5zc4HbZrTuWccECCZfBi92FDuwtqxasH+JbPB3/FOKb1m222K42R4WxuxzzMsTswfzgtSu64Q==}
+  sax@1.6.2:
+    resolution: {integrity: sha512-LsruXmwJLcJOFrllGfJTKFz77aqsretbvwhNhEW3Pk9t4M5WNiwT8wdxoHBnupsMVIw8LSGd/ZoXsWHo12YTew==}
     engines: {node: '>=11.0.0'}
 
   semver-compare@1.0.0:
@@ -2857,10 +2857,6 @@ packages:
     resolution: {integrity: sha512-to/OxuCk5DeVONcjjODT7aeoRq5NIPPlfPc0tNML+wLlnf6u5BcJz97Uukv3pT3jzorkFhUevylkAiBr+ZmV2w==}
     engines: {node: '>=18'}
 
-  tar@8.1.8:
-    resolution: {integrity: sha512-VXHSeNtzzt82VTI7WeGKcCtH1KiYYYcGk6aghfJpVlIlqxzM6TV9oI7cgJede3gEOkUMDHXBQZ8vnvr7ztvSLw==}
-    engines: {node: '>=22'}
-
   tar@8.1.9:
     resolution: {integrity: sha512-Plyss5boVYRxjz6MJKWsEvXdCsIHqIheY/E/ZqbNIbsPhh0IBIvfumnSHzjeZT3tNV3k5+37+YR5sGoFi9ZIBg==}
     engines: {node: '>=22'}
@@ -2972,8 +2968,8 @@ packages:
     resolution: {integrity: sha512-YAsrLMIlhfSCm9rga5TZsJ1mXgahs7N0qOTokzU8mFz35hUrYMvVkaEPefI3rEb/vkAWAOj1Km/qdije9RC1kQ==}
     engines: {node: '>=20'}
 
-  url-join@6.0.0:
-    resolution: {integrity: sha512-GrPbZO5/Il4fCWGbvu9nWsanTvCBOPluHf3lzCA+NlfTyObhpt4T6MufVyRj4HAkh3XARV1OTPGHmJfj6LI/jg==}
+  url-join@6.0.1:
+    resolution: {integrity: sha512-GnxPqmfpKlhsqkfIbSeVbQEHWMHAQdK04XAhPx+xIC8ysjS60n2TCfHl3ZV0McoeoMFEtxV0QSjFK/3GKWat4Q==}
     engines: {node: ^12.20.0 || ^14.13.1 || >=16.0.0}
 
   validate-npm-package-name@5.0.0:
@@ -3515,13 +3511,13 @@ snapshots:
     dependencies:
       fs-extra: 11.3.0
 
-  '@containerbase/base@15.1.53(zod@4.6.7)':
+  '@containerbase/base@15.1.54(zod@4.6.7)':
     dependencies:
       semver: 7.8.6
     optionalDependencies:
       zod: 4.6.7
 
-  '@containerbase/base@15.1.54(zod@4.6.7)':
+  '@containerbase/base@15.1.56(zod@4.6.7)':
     dependencies:
       semver: 7.8.6
     optionalDependencies:
@@ -3849,9 +3845,9 @@ snapshots:
     optionalDependencies:
       '@opentelemetry/api': 1.10.0
 
-  '@renovatebot/base-image@14.18.4(zod@4.6.7)':
+  '@renovatebot/base-image@14.18.8(zod@4.6.7)':
     dependencies:
-      '@containerbase/base': 15.1.54(zod@4.6.7)
+      '@containerbase/base': 15.1.56(zod@4.6.7)
     optionalDependencies:
       zod: 4.6.7
 
@@ -3871,7 +3867,7 @@ snapshots:
 
   '@renovatebot/osv-offline-db@4.5.13(supports-color@7.2.0)(zod@4.6.7)':
     dependencies:
-      '@containerbase/base': 15.1.53(zod@4.6.7)
+      '@containerbase/base': 15.1.54(zod@4.6.7)
       debug: 4.4.3(supports-color@7.2.0)
     transitivePeerDependencies:
       - supports-color
@@ -5762,7 +5758,7 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  renovate@45.48.5(supports-color@7.2.0)(typanion@3.14.0):
+  renovate@45.49.6(supports-color@7.2.0)(typanion@3.14.0):
     dependencies:
       '@aws-sdk/client-codecommit': 3.1176.0
       '@aws-sdk/client-ec2': 3.1176.0
@@ -5795,7 +5791,7 @@ snapshots:
       '@pnpm/parse-overrides': 1001.0.4
       '@qnighy/marshal': 0.1.3
       '@redis/client': 6.4.0(@opentelemetry/api@1.10.0)
-      '@renovatebot/base-image': 14.18.4(zod@4.6.7)
+      '@renovatebot/base-image': 14.18.8(zod@4.6.7)
       '@renovatebot/detect-tools': 5.0.0
       '@renovatebot/good-enough-parser': 4.0.3
       '@renovatebot/osv-offline': 4.5.13(supports-color@7.2.0)(zod@4.6.7)
@@ -5868,7 +5864,7 @@ snapshots:
       remark-gfm: 4.0.1(supports-color@7.2.0)
       remark-github: 12.0.0
       safe-stable-stringify: 2.5.0
-      sax: 1.6.1
+      sax: 1.6.2
       semver: 7.8.6
       semver-stable: 3.0.0
       semver-utils: 1.1.4
@@ -5877,10 +5873,10 @@ snapshots:
       slugify: 1.6.9
       source-map-support: 0.5.21
       strip-json-comments: 5.1.0
-      tar: 8.1.8
+      tar: 8.1.9
       toml-eslint-parser: 1.0.3
       upath: 3.0.8
-      url-join: 6.0.0
+      url-join: 6.0.1
       validate-npm-package-name: 7.0.2
       xmldoc: 3.0.0
       yaml: 2.9.1
@@ -5967,7 +5963,7 @@ snapshots:
 
   safe-stable-stringify@2.5.0: {}
 
-  sax@1.6.1: {}
+  sax@1.6.2: {}
 
   semver-compare@1.0.0: {}
 
@@ -6114,8 +6110,6 @@ snapshots:
       minizlib: 3.1.0
       yallist: 5.0.0
 
-  tar@8.1.8: {}
-
   tar@8.1.9: {}
 
   tinybench@6.2.5: {}
@@ -6217,7 +6211,7 @@ snapshots:
 
   upath@3.0.8: {}
 
-  url-join@6.0.0: {}
+  url-join@6.0.1: {}
 
   validate-npm-package-name@5.0.0:
     dependencies:
@@ -6321,7 +6315,7 @@ snapshots:
 
   xmldoc@3.0.0:
     dependencies:
-      sax: 1.6.1
+      sax: 1.6.2
 
   xtend@4.0.2: {}
 
